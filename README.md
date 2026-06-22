@@ -14,11 +14,12 @@ Now focused full-time on Linux infrastructure and system administration.
 
 | Area | Tools & Technologies |
 |---|---|
-| Operating Systems | RHEL, Rocky Linux, Ubuntu |
-| Shell Scripting | Bash — automation, monitoring, system tasks |
+| Operating Systems | RHEL 9.6, Rocky Linux, Ubuntu |
+| Shell Scripting | Bash — automation, monitoring, log analysis, user management |
 | Networking | TCP/IP, DNS, SSH, firewalld, nmcli |
-| Storage | LVM, disk partitioning, filesystems |
-| User & Access | useradd, chmod, ACLs, sudoers |
+| Storage | LVM, disk partitioning, filesystems (xfs, ext4) |
+| User & Access | useradd, chmod, ACLs, sudoers, account locking |
+| Log Analysis | grep, awk, sed, /var/log/messages, /var/log/secure |
 | Version Control | Git, GitHub |
 | Currently Learning | RHCSA (EX200), Ansible basics, Podman |
 
@@ -30,6 +31,8 @@ Now focused full-time on Linux infrastructure and system administration.
 |---|---|
 | [linux-admin-lab](https://github.com/gouthamkalal12/linux-admin-lab) | Hands-on notes and command references across 7 Linux admin topics |
 | [linux-health-check-script](https://github.com/gouthamkalal12/linux-health-check-script) | Bash script to monitor CPU, memory, disk, uptime and top processes |
+| [linux-log-analyzer](https://github.com/gouthamkalal12/linux-log-analyzer) | Bash script to parse log files and summarise errors, warnings and failures |
+| [linux-user-management-script](https://github.com/gouthamkalal12/linux-user-management-script) | Interactive Bash script to automate user and group management tasks |
 
 ---
 
@@ -50,10 +53,11 @@ and grow into a DevOps / Site Reliability Engineering path.
 
 ## 📫 Connect
 
-- LinkedIn: www.linkedin.com/in/gouthamkalal
+- LinkedIn: [Add your LinkedIn URL here]
 - Location: Pune, Maharashtra, India
 - Open to: On-site (Pune), Remote, Relocation within India
 
 ---
 
 *Consistency beats talent. Committing something every day.*
+
