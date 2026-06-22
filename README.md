@@ -1,15 +1,59 @@
-# Hi, I'm Shiva Chandra Goutham Kalal
+# Hi, I'm Shiva Chandra Goutham Kalal 👋
 
-## Linux Administrator Aspirant
+### Linux System Administrator (Fresher) | Shell Scripting | Networking | RHCSA in progress
 
-Motivated IT professional with international exposure and hands-on Linux administration practice.
+---
 
-Currently learning:
-- Linux Administration (RHEL, Ubuntu)
-- Shell Scripting
-- Networking Fundamentals
-- System Troubleshooting
-- Git & GitHub
+I'm a career-changer building hands-on Linux administration skills from the ground up.  
+Background in Civil Engineering + international academic exposure in Germany.  
+Now focused full-time on Linux infrastructure and system administration.
 
-Career Goal:
-To build a career as a Linux System Administrator and Infrastructure Support Engineer.
+---
+
+## 🛠️ Skills
+
+| Area | Tools & Technologies |
+|---|---|
+| Operating Systems | RHEL, Rocky Linux, Ubuntu |
+| Shell Scripting | Bash — automation, monitoring, system tasks |
+| Networking | TCP/IP, DNS, SSH, firewalld, nmcli |
+| Storage | LVM, disk partitioning, filesystems |
+| User & Access | useradd, chmod, ACLs, sudoers |
+| Version Control | Git, GitHub |
+| Currently Learning | RHCSA (EX200), Ansible basics, Podman |
+
+---
+
+## 📂 Projects
+
+| Repo | Description |
+|---|---|
+| [linux-admin-lab](https://github.com/gouthamkalal12/linux-admin-lab) | Hands-on notes and command references across 7 Linux admin topics |
+| [linux-health-check-script](https://github.com/gouthamkalal12/linux-health-check-script) | Bash script to monitor CPU, memory, disk, uptime and top processes |
+
+---
+
+## 📚 Currently Studying
+
+- RHCSA EX200 — targeting certification in 2026
+- LVM, SELinux, systemd, Podman (containers)
+- Ansible for configuration management
+
+---
+
+## 📈 Goal
+
+To secure a role as a **Linux System Administrator** or **Infrastructure Support Engineer**  
+and grow into a DevOps / Site Reliability Engineering path.
+
+---
+
+## 📫 Connect
+
+- LinkedIn: www.linkedin.com/in/gouthamkalal
+- Location: Pune, Maharashtra, India
+- Open to: On-site (Pune), Remote, Relocation within India
+
+---
+
+*Consistency beats talent. Committing something every day.*
