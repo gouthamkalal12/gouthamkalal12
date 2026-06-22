@@ -53,7 +53,7 @@ and grow into a DevOps / Site Reliability Engineering path.
 
 ## 📫 Connect
 
-- LinkedIn: [Add your LinkedIn URL here]
+- LinkedIn: www.linkedin.com/in/gouthamkalal
 - Location: Pune, Maharashtra, India
 - Open to: On-site (Pune), Remote, Relocation within India
 
